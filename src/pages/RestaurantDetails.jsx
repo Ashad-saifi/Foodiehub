@@ -91,7 +91,7 @@ const RestaurantDetails = () => {
                 {restaurant.cuisine}
               </div>
               <div className="text-sm text-gray-500">
-                Delivery Fee: $2.99
+                Delivery Fee: ₹2.99
               </div>
             </div>
           </div>

@@ -114,7 +114,7 @@ export const fetchOffers = async () => {
     {
       id: 2,
       title: 'Free Delivery',
-      description: 'On orders above $25',
+      description: 'On orders above ₹25',
       image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400',
     },
   ];

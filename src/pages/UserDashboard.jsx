@@ -159,7 +159,7 @@ const UserDashboard = () => {
                       <p className="text-sm text-gray-600">{order.date}</p>
                     </div>
                     <div className="mt-2 md:mt-0 text-right">
-                      <p className="text-lg font-bold text-orange-500">${order.total.toFixed(2)}</p>
+                      <p className="text-lg font-bold text-orange-500">₹{order.total.toFixed(2)}</p>
                       <div className="flex items-center mt-1">
                         <FaStar className="text-yellow-400 mr-1" />
                         <span className="text-sm text-gray-600">{order.rating}/5</span>

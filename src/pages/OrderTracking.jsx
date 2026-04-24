@@ -128,7 +128,7 @@ const OrderTracking = () => {
           <div className="mt-6 pt-4 border-t">
             <div className="flex justify-between items-center">
               <span className="text-lg font-bold text-gray-900">Total</span>
-              <span className="text-lg font-bold text-orange-500">$32.47</span>
+              <span className="text-lg font-bold text-orange-500">₹32.47</span>
             </div>
           </div>
         </div>
