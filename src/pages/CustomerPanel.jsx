@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
 import { FaShoppingCart, FaSearch, FaFilter, FaStar, FaPlus, FaMinus, FaHistory, FaHeart, FaTruck, FaClock } from 'react-icons/fa';
+import { useUser } from '../context/UserContext';
 
 const CustomerPanel = () => {
+  const { user } = useUser();
   const [searchTerm, setSearchTerm] = useState('');
   const [filterCategory, setFilterCategory] = useState('all');
   const [cart, setCart] = useState([]);
@@ -141,8 +143,12 @@ const CustomerPanel = () => {
         {/* Header with View Switcher */}
         <div className="mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h1 className="text-4xl font-bold text-gray-900 mb-2">Order Your Food</h1>
-            <p className="text-gray-600">Browse restaurants and order your favorite meals</p>
+            <div className="flex items-center space-x-2 mb-2">
+              <span className="text-3xl">👨‍💼</span>
+              <h1 className="text-4xl font-bold text-gray-900">Order Your Food</h1>
+            </div>
+            <p className="text-gray-600">Hi {user?.name}! Browse restaurants and order your favorite meals</p>
+            <p className="text-sm text-blue-600 mt-2">📧 {user?.email}</p>
           </div>
           <div className="flex gap-2 mt-4 sm:mt-0">
             <button

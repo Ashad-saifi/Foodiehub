@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
-import { FaStore, FaUtensils, FaShoppingCart, FaUsers, FaChartBar, FaCog, FaEdit, FaTrash, FaPlus, FaArrowUp, FaDownload, FaPhone, FaEnvelope, FaCalendar } from 'react-icons/fa';
+import { FaStore, FaUtensils, FaShoppingCart, FaUsers, FaChartBar, FaCog, FaEdit, FaTrash, FaPlus, FaArrowUp, FaDownload, FaPhone, FaEnvelope, FaCalendar, FaShieldAlt } from 'react-icons/fa';
+import { useUser } from '../context/UserContext';
 
 const AdminPanelEnhanced = () => {
+  const { user, userRole } = useUser();
   const [activeTab, setActiveTab] = useState('dashboard');
   const [showAddRestaurantForm, setShowAddRestaurantForm] = useState(false);
   const [showAddMenuForm, setShowAddMenuForm] = useState(false);
+  const [userFilter, setUserFilter] = useState('all');
 
   // Mock data
   const [restaurants, setRestaurants] = useState([
@@ -116,8 +119,12 @@ const AdminPanelEnhanced = () => {
         {/* Header */}
         <div className="mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h1 className="text-4xl font-bold text-gray-900 mb-2">Admin Dashboard</h1>
-            <p className="text-gray-600">Manage all restaurant operations, analytics, and user data</p>
+            <div className="flex items-center space-x-3 mb-2">
+              <FaShieldAlt className="text-3xl text-purple-600" />
+              <h1 className="text-4xl font-bold text-gray-900">Admin Dashboard</h1>
+            </div>
+            <p className="text-gray-600">Full system management - View all restaurants, users, and activities</p>
+            <p className="text-sm text-purple-600 mt-2">👤 Admin: {user?.name || 'Administrator'}</p>
           </div>
           <button
             onClick={handleExportData}
@@ -600,8 +607,28 @@ const AdminPanelEnhanced = () => {
 
         {/* Users Tab */}
         {activeTab === 'users' && (
-          <div className="bg-white rounded-lg shadow overflow-hidden">
-            <table className="min-w-full table-auto">
+          <div className="space-y-6">
+            {/* User Filter */}
+            <div className="bg-white rounded-lg shadow p-4 flex flex-wrap gap-2">
+              {['all', 'customer', 'restaurant_owner', 'admin'].map((filter) => (
+                <button
+                  key={filter}
+                  onClick={() => setUserFilter(filter)}
+                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                    userFilter === filter
+                      ? 'bg-blue-500 text-white'
+                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                  }`}
+                >
+                  {filter === 'all' && 'All Users'}
+                  {filter === 'customer' && '👨‍💼 Customers'}
+                  {filter === 'restaurant_owner' && '🏪 Owners'}
+                  {filter === 'admin' && '⚙️ Admins'}
+                </button>
+              ))}
+            </div>
+
+            {/* Users Table */}
               <thead className="bg-gray-50">
                 <tr>
                   <th className="px-4 py-3 text-left text-sm font-semibold">Name</th>
@@ -614,9 +641,18 @@ const AdminPanelEnhanced = () => {
                 </tr>
               </thead>
               <tbody>
-                {users.map((user) => (
+                {users.filter(u => userFilter === 'all' || u.role.toLowerCase().replace(' ', '_') === userFilter).map((user) => (
                   <tr key={user.id} className="border-t hover:bg-gray-50">
-                    <td className="px-4 py-3 text-sm font-semibold text-gray-900">{user.name}</td>
+                    <td className="px-4 py-3 text-sm font-semibold text-gray-900">
+                      <div className="flex items-center space-x-2">
+                        <span>
+                          {user.role === 'Admin' && '⚙️'}
+                          {user.role === 'Customer' && '👨‍💼'}
+                          {user.role === 'Restaurant Owner' && '🏪'}
+                        </span>
+                        <span>{user.name}</span>
+                      </div>
+                    </td>
                     <td className="px-4 py-3 text-sm text-gray-600">{user.email}</td>
                     <td className="px-4 py-3 text-sm">
                       <span className={`px-2 py-1 rounded-full text-xs font-semibold ${

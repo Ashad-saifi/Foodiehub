@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
 import { FaCheckCircle, FaHourglassHalf, FaTruck, FaTimesCircle, FaUtensils, FaChartLine, FaBell, FaClock, FaUser, FaPhone, FaMapMarkerAlt, FaEdit, FaTrash, FaPlus } from 'react-icons/fa';
+import { useUser } from '../context/UserContext';
 
 const RestaurantOwnerPanel = () => {
+  const { user, restaurantId } = useUser();
   const [activeTab, setActiveTab] = useState('orders');
   const [filterStatus, setFilterStatus] = useState('all');
   const [orders, setOrders] = useState([
@@ -103,11 +105,13 @@ const RestaurantOwnerPanel = () => {
   return (
     <div className="min-h-screen bg-gray-50 p-4 sm:p-6 lg:p-8">
       <div className="max-w-7xl mx-auto">
-        {/* Header */}
+        {/* Header - Show only this restaurant's info */}
         <div className="mb-8">
-          <h1 className="text-4xl font-bold text-gray-900 mb-2">Restaurant Owner Panel</h1>
-          <p className="text-gray-600">Manage orders, menu, and track performance</p>
-        </div>
+          <div className="bg-white rounded-lg shadow p-6 mb-6">
+            <h1 className="text-4xl font-bold text-gray-900 mb-2">🏪 {user?.restaurantName || 'Restaurant'}</h1>
+            <p className="text-gray-600">Manage orders and menu for your restaurant</p>
+            <p className="text-sm text-blue-600 mt-2">Restaurant ID: {restaurantId}</p>
+          </div>
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">

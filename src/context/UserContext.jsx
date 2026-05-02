@@ -5,19 +5,42 @@ const UserContext = createContext();
 export const UserProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [userRole, setUserRole] = useState(null); // 'customer', 'restaurant_owner', 'admin'
+  const [restaurantId, setRestaurantId] = useState(null); // For restaurant owners to track their restaurant
 
   const login = (userData) => {
     setUser(userData);
+    setUserRole(userData?.role || 'customer');
+    setRestaurantId(userData?.restaurantId || null);
     setIsLoggedIn(true);
   };
 
   const logout = () => {
     setUser(null);
+    setUserRole(null);
+    setRestaurantId(null);
     setIsLoggedIn(false);
   };
 
+  const switchRole = (role) => {
+    setUserRole(role);
+  };
+
+  const updateRestaurantId = (id) => {
+    setRestaurantId(id);
+  };
+
   return (
-    <UserContext.Provider value={{ user, isLoggedIn, login, logout }}>
+    <UserContext.Provider value={{
+      user,
+      isLoggedIn,
+      login,
+      logout,
+      userRole,
+      switchRole,
+      restaurantId,
+      updateRestaurantId
+    }}>
       {children}
     </UserContext.Provider>
   );
