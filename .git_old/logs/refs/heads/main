@@ -1,0 +1,9 @@
+0000000000000000000000000000000000000000 f21df53738f84c13fd03577d63a06c60c16075fc Ashad <ashad@example.com> 1777039303 +0530	commit (initial): Add admin and user panels with responsive design
+f21df53738f84c13fd03577d63a06c60c16075fc 8a31b3cb0c97d8a79663487a04c37a90a4d5eb33 Ashad <ashad@example.com> 1777039507 +0530	commit: Enhanced admin panel with full functionality, responsive design, and mock data
+8a31b3cb0c97d8a79663487a04c37a90a4d5eb33 4b920a08bdb4d995eef529f9697a36e70cf73061 Ashad <ashad@example.com> 1777039930 +0530	commit: Replace USD currency with Indian Rupee (₹) symbol across all pages
+4b920a08bdb4d995eef529f9697a36e70cf73061 cf012e44b4685180725908c21546a4952fb8c402 Ashad <ashad@example.com> 1777705341 +0530	commit: Enhance three-panel system with comprehensive features
+cf012e44b4685180725908c21546a4952fb8c402 588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 Ashad <ashad@example.com> 1777705739 +0530	commit: Implement unified three-panel system with role-based access control
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 bf4c3c8eceb916bee8f1872e1b5b1830498ff9bf Ashad <ashad@example.com> 1777948094 +0530	commit: Update FoodieHub UI/UX, add demo login credentials, and improve panel components
+bf4c3c8eceb916bee8f1872e1b5b1830498ff9bf b0dd0823d269eb78a6da74a1b285e891b23a0883 Ashad <ashad@example.com> 1777949014 +0530	commit: Add .gitignore to exclude node_modules, dist, and build files
+b0dd0823d269eb78a6da74a1b285e891b23a0883 588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 Ashad <ashad@example.com> 1777950304 +0530	reset: moving to 588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 9430f4756351705935d5fc133cf90c4b359e683a Ashad <ashad@example.com> 1777981181 +0530	commit (merge): resolved conflicts

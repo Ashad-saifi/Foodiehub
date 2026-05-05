@@ -1,0 +1,24 @@
+# pack-refs with: peeled fully-peeled sorted 
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 refs/heads/copilot/worktree-2026-05-02T07-45-53
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 refs/heads/copilot/worktree-2026-05-05T03-17-14
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 refs/heads/copilot/worktree-2026-05-05T03-19-20
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 refs/heads/copilot/worktree-2026-05-05T03-19-44
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 refs/heads/final-recovery
+9430f4756351705935d5fc133cf90c4b359e683a refs/heads/main
+cf012e44b4685180725908c21546a4952fb8c402 refs/heads/recovered-branch
+6adf8d8cdb54d6ac2ba44e4d8fb0d88177c59292 refs/heads/recovery-final
+5a7a8a15aab8fbe3885c477a70ab53deec5220b9 refs/remotes/origin/dab-day5-design
+a3c259031563b64c463289d4342616f7e3a50096 refs/remotes/origin/db-day1-design
+dce9384076e6bdb7f7423e818a2d4a809befcf25 refs/remotes/origin/db-day2-models
+2a96bf16ac2f8f9914fc09ceee29f2658f76413d refs/remotes/origin/db-day3-backend
+f61d4aaa170b4a0175cde88bdc5683e7ec5aadab refs/remotes/origin/db-day4-design
+5a7a8a15aab8fbe3885c477a70ab53deec5220b9 refs/remotes/origin/db-day6-database
+f784d330e40e4ddf33e358940e7f85e08d2be4ab refs/remotes/origin/db-day7-improvements
+b0120a030055aa95e00ed0f8a6a523ba607543a7 refs/remotes/origin/feature/backend-integration
+588f04d7e22e43b807ca0f0e597dfe74f3ef3ae7 refs/remotes/origin/final-recovery
+1267895f9532de21bfafe41d6d3318e7e38305b7 refs/remotes/origin/full-stack-v1-complete
+9430f4756351705935d5fc133cf90c4b359e683a refs/remotes/origin/main
+cf012e44b4685180725908c21546a4952fb8c402 refs/remotes/origin/recovered-branch
+831d43dc9fe0015e1a48fc64e335c89218101ba3 refs/remotes/origin/recovery-final
+464db6c4c2c69d36bc50646616d128b8d43e509e refs/remotes/origin/revert-2-db-day2-models
+25c5b6d41c679a3b944e270d064f0ceaa27e9637 refs/stash

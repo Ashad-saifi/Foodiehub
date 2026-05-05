@@ -1,0 +1,28 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Ashad-saifi/Foodiehub.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	vscode-merge-base = origin/main
+[branch "copilot/worktree-2026-05-05T03-17-14"]
+	vscode-merge-base = origin/main
+[branch "copilot/worktree-2026-05-05T03-19-20"]
+	vscode-merge-base = origin/main
+[branch "copilot/worktree-2026-05-05T03-19-44"]
+	vscode-merge-base = origin/main
+[branch "recovered-branch"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/recovered-branch
+[branch "final-recovery"]
+	vscode-merge-base = origin/main
+[branch "recovery-final"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/recovery-final
