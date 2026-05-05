@@ -184,3 +184,6 @@ a:focus {
     @apply grid-cols-3;
   }
 }
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
