@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { FaSearch, FaStar } from 'react-icons/fa';
@@ -321,4 +322,31 @@ const Home = () => {
 };
 
 >>>>>>> origin/db-day1-design
+=======
+import React, { useState, useEffect } from "react";
+import { getRestaurants } from "../services/api";
+
+const Home = () => {
+  const [restaurants, setRestaurants] = useState([]);
+
+  useEffect(() => {
+    const fetchData = async () => {
+      const data = await getRestaurants();
+      setRestaurants(data);
+    };
+
+    fetchData();
+  }, []);
+
+  return (
+    <div>
+      <h1>Restaurants</h1>
+      {restaurants.map((r, index) => (
+        <p key={index}>{r.name}</p>
+      ))}
+    </div>
+  );
+};
+
+>>>>>>> origin/db-day6-database
 export default Home;
