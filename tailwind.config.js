@@ -54,7 +54,9 @@ export default {
       transitionDuration: {
         '400': '400ms',
       },
+      }
     },
-  },
+  
   plugins: [],
-}
+
+  }
