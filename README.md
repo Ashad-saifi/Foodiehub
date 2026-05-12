@@ -1,1 +1,76 @@
-# Foodiehub
+# 🍕 FoodieHub
+### Smart Food Delivery & Restaurant Management Platform
+
+> A modern and responsive food ordering web application inspired by Zomato & Swiggy.
+
+---
+
+## 🚀 About The Project
+
+FoodieHub is a full-featured food delivery platform designed for:
+- 👤 Customers
+- 🍽️ Restaurants
+- 🛡️ Admins
+
+The project focuses on creating a clean UI/UX, smooth user experience, and scalable frontend architecture using React.js.
+
+---
+
+# ✨ Features
+
+## 👤 Customer Features
+- 🔍 Search Restaurants & Foods
+- 🛒 Add to Cart
+- ❤️ Wishlist / Favorites
+- 📱 Responsive UI
+- 📦 Order Tracking
+
+---
+
+## 🍽️ Restaurant Features
+- 📋 Manage Food Menu
+- ✅ Accept / Reject Orders
+- 📊 Monitor Orders
+- 💰 Sales Overview
+
+---
+
+## 🛡️ Admin Features
+- 👥 User Management
+- 🏪 Restaurant Monitoring
+- 📈 Analytics Dashboard
+- ⚙️ Platform Control
+
+---
+
+# 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| React.js | Frontend Framework |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript | Functionality |
+| Git & GitHub | Version Control |
+
+---
+
+# 📂 Folder Structure
+
+```bash
+FoodieHub/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── layouts/
+│   ├── styles/
+│   ├── context/
+│   ├── App.js
+│   └── index.js
+│
+├── package.json
+└── README.md
