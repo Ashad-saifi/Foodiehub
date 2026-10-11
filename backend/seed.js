@@ -7,15 +7,25 @@ dotenv.config();
 mongoose.connect(process.env.MONGO_URI);
 
 const seedData = async () => {
-  await Restaurant.deleteMany();
+  await mongoose.connect(process.env.MONGO_URI);
+  const existingRestaurants = await Restaurant.countDocuments();
+  if (existingRestaurants > 0) {
+    console.log("Existing restaurant data preserved; seed skipped.");
+    await mongoose.disconnect();
+    return;
+  }
 
   await Restaurant.insertMany([
-    { name: "Pizza Hub", cuisine: "Italian", rating: 4.5 },
-    { name: "Burger King", cuisine: "Fast Food", rating: 4.2 }
+    { name: "Sharma Ji Ka Dhaba", cuisine: "North Indian", city: "Delhi", rating: 4.5, capacity: 48 },
+    { name: "Dakshin Spice Kitchen", cuisine: "South Indian", city: "Chennai", rating: 4.2, capacity: 36 }
   ]);
 
-  console.log("Data inserted");
-  process.exit();
+  console.log("Restaurant seed data added.");
+  await mongoose.disconnect();
 };
 
-seedData();
+seedData().catch(async (error) => {
+  console.error(error);
+  await mongoose.disconnect();
+  process.exitCode = 1;
+});

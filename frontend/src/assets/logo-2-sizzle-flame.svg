@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5722"/>
+      <stop offset="60%" stop-color="#FF8A00"/>
+      <stop offset="100%" stop-color="#FFB300"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill="url(#flameGrad)"/>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.3"/>
+  <!-- Flame Silhouette -->
+  <path d="M32 9 C35 18, 48 24, 48 37 C48 46, 40.8 53, 32 53 C23.2 53, 16 46, 16 37 C16 28, 23 23, 26 17 C28 24, 30 25, 32 9 Z" fill="#FFFFFF"/>
+  <!-- Fork Silhouette cut inside flame -->
+  <path d="M29 32 V43 M32 30 V43 M35 32 V43" stroke="#FF5722" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M27 36 C27 41, 37 41, 37 36" fill="none" stroke="#FF5722" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M32 43 V48" stroke="#FF5722" stroke-width="3" stroke-linecap="round"/>
+</svg>

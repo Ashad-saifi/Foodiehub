@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="pinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B35"/>
+      <stop offset="100%" stop-color="#D9480F"/>
+    </linearGradient>
+  </defs>
+  <!-- Location Pin Geometry -->
+  <path d="M32 59 C32 59, 52 40, 52 25 C52 14, 43 5, 32 5 C21 5, 12 14, 12 25 C12 40, 32 59, 32 59 Z" fill="url(#pinGrad)"/>
+  <!-- Inner Circular Window -->
+  <circle cx="32" cy="24" r="14" fill="#FFFFFF"/>
+  <!-- Plate & Cloche inside Pin -->
+  <path d="M22 28 C22 21, 26 19, 32 19 C38 19, 42 21, 42 28 Z" fill="#285D47"/>
+  <circle cx="32" cy="18" r="1.8" fill="#F59E0B"/>
+  <rect x="20" y="28" width="24" height="2.5" rx="1.2" fill="#F59E0B"/>
+  <circle cx="32" cy="34" r="2" fill="#E07A5F"/>
+</svg>

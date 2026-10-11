@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodieHub · 6 Premium Logo Concepts & Showcase</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Righteous&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --primary-green: #285D47;
+        --deep-forest: #143A2A;
+        --coral-orange: #FF6B35;
+        --warm-amber: #F59E0B;
+        --bg-light: #F8FAF7;
+        --card-bg: #FFFFFF;
+        --text-dark: #192A20;
+        --text-muted: #627267;
+        --border-color: #E2E8E0;
+        --radius: 18px;
+        --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+        --font-brand: 'Righteous', cursive;
+        --font-display: 'Outfit', sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+        line-height: 1.5;
+        min-height: 100vh;
+        padding-bottom: 80px;
+      }
+
+      .top-banner {
+        background: linear-gradient(135deg, var(--deep-forest) 0%, #1d4d38 100%);
+        color: #ffffff;
+        padding: 48px 24px 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+      }
+
+      .top-banner::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 1200px;
+        height: 1px;
+        background: radial-gradient(circle, rgba(255,107,53,0.8) 0%, transparent 70%);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255, 107, 53, 0.2);
+        border: 1px solid rgba(255, 107, 53, 0.4);
+        color: #FFA585;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+
+      .top-banner h1 {
+        font-family: var(--font-display);
+        font-size: clamp(32px, 5vw, 48px);
+        font-weight: 800;
+        letter-spacing: -0.5px;
+        line-height: 1.15;
+        margin-bottom: 12px;
+      }
+
+      .top-banner p {
+        color: #CAD5CF;
+        font-size: 16px;
+        max-width: 640px;
+        margin: 0 auto 24px;
+      }
+
+      /* Control Bar */
+      .control-bar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 10px;
+      }
+
+      .theme-btn {
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        color: #fff;
+        padding: 9px 18px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: all 0.2s ease;
+      }
+
+      .theme-btn:hover, .theme-btn.active {
+        background: #fff;
+        color: var(--deep-forest);
+        border-color: #fff;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+      }
+
+      .container {
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 40px 24px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+        gap: 28px;
+      }
+
+      /* Card Styles */
+      .logo-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 20px rgba(20, 58, 42, 0.04);
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+      }
+
+      .logo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 16px 36px rgba(20, 58, 42, 0.12);
+        border-color: #B5D2C5;
+      }
+
+      .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 20px;
+        background: #FAFCFA;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .card-number {
+        font-family: var(--font-display);
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--primary-green);
+        background: #EAF3EE;
+        padding: 4px 10px;
+        border-radius: 8px;
+      }
+
+      .card-tag {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--coral-orange);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      /* Logo Display Canvas */
+      .canvas {
+        min-height: 220px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 36px 24px;
+        position: relative;
+        background: #FFFFFF;
+        transition: background 0.3s ease;
+      }
+
+      body.theme-dark .canvas {
+        background: #111B15;
+      }
+
+      body.theme-green .canvas {
+        background: #1E4D38;
+      }
+
+      .logo-unit {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        text-decoration: none;
+        user-select: none;
+      }
+
+      .logo-mark {
+        width: 68px;
+        height: 68px;
+        flex-shrink: 0;
+        filter: drop-shadow(0 4px 10px rgba(0,0,0,0.08));
+        transition: transform 0.3s ease;
+      }
+
+      .logo-card:hover .logo-mark {
+        transform: scale(1.06) rotate(1deg);
+      }
+
+      .logo-typography {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .brand-title {
+        font-family: var(--font-brand);
+        font-size: 34px;
+        line-height: 1;
+        letter-spacing: -0.5px;
+        color: var(--deep-forest);
+        display: flex;
+        align-items: baseline;
+      }
+
+      body.theme-dark .brand-title {
+        color: #F1F5F2;
+      }
+
+      body.theme-green .brand-title {
+        color: #FFFFFF;
+      }
+
+      .brand-accent {
+        color: var(--coral-orange);
+        margin-left: 1px;
+      }
+
+      body.theme-green .brand-accent {
+        color: #FBBF24;
+      }
+
+      .brand-sub {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        margin-top: 5px;
+      }
+
+      body.theme-dark .brand-sub {
+        color: #94A3B8;
+      }
+
+      body.theme-green .brand-sub {
+        color: #C0D8CC;
+      }
+
+      /* Card Body & Info */
+      .card-info {
+        padding: 20px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: #FAFCFA;
+        border-top: 1px solid var(--border-color);
+      }
+
+      .concept-title {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 6px;
+      }
+
+      .concept-desc {
+        font-size: 13.5px;
+        color: var(--text-muted);
+        line-height: 1.5;
+        margin-bottom: 18px;
+      }
+
+      /* Actions */
+      .card-actions {
+        display: flex;
+        gap: 10px;
+      }
+
+      .btn {
+        flex: 1;
+        padding: 10px 14px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 13.5px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        border: none;
+      }
+
+      .btn-primary {
+        background: var(--primary-green);
+        color: #fff;
+      }
+
+      .btn-primary:hover {
+        background: #1e4a37;
+        box-shadow: 0 4px 12px rgba(40, 93, 71, 0.35);
+      }
+
+      .btn-secondary {
+        background: #FFFFFF;
+        color: var(--text-dark);
+        border: 1px solid var(--border-color);
+      }
+
+      .btn-secondary:hover {
+        background: #EDF3EE;
+        border-color: #CAD5CF;
+      }
+
+      /* Live Mockup Section */
+      .mockups-section {
+        margin-top: 70px;
+        background: #FFFFFF;
+        border-radius: 24px;
+        padding: 40px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 36px;
+      }
+
+      .section-header h2 {
+        font-family: var(--font-display);
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 8px;
+      }
+
+      .section-header p {
+        color: var(--text-muted);
+        font-size: 15px;
+      }
+
+      .mockup-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+      }
+
+      .mockup-item {
+        background: #F8FAF7;
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 24px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .mockup-item h3 {
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 16px;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      /* Mockup representations */
+      /* 1. App Icon */
+      .mockup-icon {
+        width: 100px;
+        height: 100px;
+        border-radius: 24px;
+        box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+        display: grid;
+        place-items: center;
+        margin: 10px 0 20px;
+        transition: transform 0.3s ease;
+      }
+      .mockup-icon:hover {
+        transform: scale(1.08) rotate(-2deg);
+      }
+
+      /* 2. Paper Bag */
+      .mockup-bag {
+        width: 170px;
+        height: 200px;
+        background: #C49E73;
+        border-radius: 6px;
+        box-shadow: 0 14px 28px rgba(92, 64, 40, 0.25);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 18px;
+        position: relative;
+        margin-bottom: 16px;
+      }
+      .mockup-bag::before {
+        content: "";
+        position: absolute;
+        top: -14px;
+        width: 60px;
+        height: 24px;
+        border: 4px solid #8D6743;
+        border-bottom: none;
+        border-radius: 14px 14px 0 0;
+      }
+      .bag-stamp {
+        background: rgba(255,255,255,0.95);
+        padding: 10px 14px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+
+      /* 3. Header Navbar Mockup */
+      .mockup-nav {
+        width: 100%;
+        background: #fff;
+        border: 1px solid #e2e8e0;
+        border-radius: 12px;
+        padding: 12px 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        margin-bottom: 16px;
+      }
+
+      /* Toast Notification */
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        background: #143A2A;
+        color: #fff;
+        padding: 14px 22px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+        font-weight: 600;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transform: translateY(100px);
+        opacity: 0;
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        z-index: 9999;
+      }
+      .toast.show {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      @media (max-width: 768px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .canvas {
+          padding: 28px 16px;
+        }
+        .brand-title {
+          font-size: 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top Header Banner -->
+    <header class="top-banner">
+      <div class="badge">✨ FoodieHub Brand Identity 2026</div>
+      <h1>Choose Your Perfect FoodieHub Logo</h1>
+      <p>Yahan FoodieHub ke liye 6 high-quality, unique aur professional logo designs hain. Aap kisi bhi logo ko preview kar sakte hain, SVG download kar sakte hain ya directly website par apply kar sakte hain!</p>
+      
+      <div class="control-bar">
+        <span style="font-size: 13px; font-weight: 600; opacity: 0.8; margin-right: 4px;">Background Preview:</span>
+        <button class="theme-btn active" onclick="setTheme('light', this)">☀️ Pure White</button>
+        <button class="theme-btn" onclick="setTheme('green', this)">🌿 Emerald Forest</button>
+        <button class="theme-btn" onclick="setTheme('dark', this)">🌙 Modern Dark</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="grid">
+        
+        <!-- =================== LOGO 1 =================== -->
+        <article class="logo-card">
+          <div class="card-header">
+            <span class="card-number">Concept 01</span>
+            <span class="card-tag">⭐ Recommended</span>
+          </div>
+          <div class="canvas">
+            <div class="logo-unit" id="logo-unit-1">
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#285D47"/>
+                    <stop offset="100%" stop-color="#143A2A"/>
+                  </linearGradient>
+                  <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FCD34D"/>
+                    <stop offset="100%" stop-color="#F59E0B"/>
+                  </linearGradient>
+                  <linearGradient id="coral1" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FF7A59"/>
+                    <stop offset="100%" stop-color="#EA580C"/>
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg1)"/>
+                <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.2"/>
+                <!-- Steam -->
+                <path d="M25 21 C22 17, 27 14, 25 10" stroke="url(#coral1)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M32 20 C29 15, 35 12, 32 8" stroke="url(#gold1)" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M39 21 C36 17, 41 14, 39 10" stroke="url(#coral1)" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Cloche Knob -->
+                <circle cx="32" cy="24" r="3" fill="url(#gold1)"/>
+                <path d="M32 27 L32 29" stroke="url(#gold1)" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Cloche Dome -->
+                <path d="M14 42 C14 29 22 29 32 29 C42 29 50 29 50 42 Z" fill="#FFFFFF"/>
+                <path d="M18 40 C21 32 27 31 32 31 C37 31 43 32 46 40" fill="none" stroke="url(#gold1)" stroke-width="1.5" opacity="0.6"/>
+                <!-- Base -->
+                <rect x="11" y="42" width="42" height="4" rx="2" fill="url(#gold1)"/>
+                <path d="M20 48 H44" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+              </svg>
+              <div class="logo-typography">
+                <span class="brand-title">Foodie<span class="brand-accent">Hub</span></span>
+                <span class="brand-sub">Local food, delivered</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div>
+              <h3 class="concept-title">The Royal Gourmet Cloche</h3>
+              <p class="concept-desc">Sleek rounded emerald badge with golden cloche dome & steaming aromatic curves. High-end, trustworthy, and mouth-watering.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="copySVG(1)">📋 Copy SVG</button>
+              <button class="btn btn-secondary" onclick="downloadSVG(1, 'foodiehub-gourmet-cloche.svg')">⬇️ Download</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================== LOGO 2 =================== -->
+        <article class="logo-card">
+          <div class="card-header">
+            <span class="card-number">Concept 02</span>
+            <span class="card-tag">🔥 Swift & Fiery</span>
+          </div>
+          <div class="canvas">
+            <div class="logo-unit" id="logo-unit-2">
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="flameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF5722"/>
+                    <stop offset="60%" stop-color="#FF8A00"/>
+                    <stop offset="100%" stop-color="#FFB300"/>
+                  </linearGradient>
+                  <linearGradient id="innerFlame" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FFF3E0"/>
+                    <stop offset="100%" stop-color="#FFE082"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="32" cy="32" r="29" fill="url(#flameGrad)"/>
+                <circle cx="32" cy="32" r="29" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.3"/>
+                <!-- Flame Silhouette -->
+                <path d="M32 9 C35 18, 48 24, 48 37 C48 46, 40.8 53, 32 53 C23.2 53, 16 46, 16 37 C16 28, 23 23, 26 17 C28 24, 30 25, 32 9 Z" fill="#FFFFFF"/>
+                <!-- Inner Fork Silhouette cut into flame -->
+                <path d="M29 32 V43 M32 30 V43 M35 32 V43" stroke="#FF5722" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M27 36 C27 41, 37 41, 37 36" fill="none" stroke="#FF5722" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M32 43 V48" stroke="#FF5722" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <div class="logo-typography">
+                <span class="brand-title" style="letter-spacing: -0.8px;">Foodie<span class="brand-accent" style="color: #FF5722;">Hub</span></span>
+                <span class="brand-sub">Hot & Fast Delivery</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div>
+              <h3 class="concept-title">The Sizzle Flame & Fork</h3>
+              <p class="concept-desc">Vibrant blazing fire emblem with negative-space chef's fork. Signifies freshly cooked piping-hot meals and lightning delivery.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="copySVG(2)">📋 Copy SVG</button>
+              <button class="btn btn-secondary" onclick="downloadSVG(2, 'foodiehub-sizzle-flame.svg')">⬇️ Download</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================== LOGO 3 =================== -->
+        <article class="logo-card">
+          <div class="card-header">
+            <span class="card-number">Concept 03</span>
+            <span class="card-tag">🌱 Wholesome & Organic</span>
+          </div>
+          <div class="canvas">
+            <div class="logo-unit" id="logo-unit-3">
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="bowlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#2D6A4F"/>
+                    <stop offset="100%" stop-color="#1B4332"/>
+                  </linearGradient>
+                  <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#52B788"/>
+                    <stop offset="100%" stop-color="#2D6A4F"/>
+                  </linearGradient>
+                </defs>
+                <!-- Outer Ring -->
+                <circle cx="32" cy="32" r="28" fill="#F4F8F5" stroke="#2D6A4F" stroke-width="3"/>
+                <!-- Fresh Leaf Sprouts on top -->
+                <path d="M32 20 C28 14, 21 15, 20 19 C20 23, 26 23, 32 20 Z" fill="url(#leafGrad)"/>
+                <path d="M32 20 C36 14, 43 15, 44 19 C44 23, 38 23, 32 20 Z" fill="#74C69D"/>
+                <circle cx="32" cy="20" r="1.5" fill="#DDA84F"/>
+                <!-- Ceramic Bowl -->
+                <path d="M16 32 C16 45, 23 50, 32 50 C41 50, 48 45, 48 32 Z" fill="url(#bowlGrad)"/>
+                <!-- Bowl Rim -->
+                <rect x="14" y="29" width="36" height="4" rx="2" fill="#E07A5F"/>
+                <!-- Soup Waves / Steams inside bowl -->
+                <path d="M22 37 C26 39, 28 35, 32 37 C36 39, 38 35, 42 37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+              </svg>
+              <div class="logo-typography">
+                <span class="brand-title">Foodie<span class="brand-accent" style="color: #2D6A4F;">Hub</span></span>
+                <span class="brand-sub">Fresh Neighbourhood Eats</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div>
+              <h3 class="concept-title">The Artisan Bowl & Basil</h3>
+              <p class="concept-desc">Artisanal kitchen bowl topped with fresh herb leaves. Conveys clean ingredients, healthy home-cooked flavor and community dining.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="copySVG(3)">📋 Copy SVG</button>
+              <button class="btn btn-secondary" onclick="downloadSVG(3, 'foodiehub-artisan-bowl.svg')">⬇️ Download</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================== LOGO 4 =================== -->
+        <article class="logo-card">
+          <div class="card-header">
+            <span class="card-number">Concept 04</span>
+            <span class="card-tag">📍 Smart Location Hub</span>
+          </div>
+          <div class="canvas">
+            <div class="logo-unit" id="logo-unit-4">
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="pinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF6B35"/>
+                    <stop offset="100%" stop-color="#D9480F"/>
+                  </linearGradient>
+                </defs>
+                <!-- Location Pin Geometry -->
+                <path d="M32 59 C32 59, 52 40, 52 25 C52 14, 43 5, 32 5 C21 5, 12 14, 12 25 C12 40, 32 59, 32 59 Z" fill="url(#pinGrad)"/>
+                <!-- Inner Circular Window -->
+                <circle cx="32" cy="24" r="14" fill="#FFFFFF"/>
+                <!-- Plate & Cloche inside Pin -->
+                <path d="M22 28 C22 21, 26 19, 32 19 C38 19, 42 21, 42 28 Z" fill="#285D47"/>
+                <circle cx="32" cy="18" r="1.8" fill="#F59E0B"/>
+                <rect x="20" y="28" width="24" height="2.5" rx="1.2" fill="#F59E0B"/>
+                <circle cx="32" cy="34" r="2" fill="#E07A5F"/>
+              </svg>
+              <div class="logo-typography">
+                <span class="brand-title">Foodie<span class="brand-accent" style="color: #FF6B35;">Hub</span></span>
+                <span class="brand-sub">Locate · Order · Enjoy</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div>
+              <h3 class="concept-title">The Foodie Map Pin Hub</h3>
+              <p class="concept-desc">GPS map pin with a gourmet serving cloche inside the center. Instant recognition for food discovery and neighbourhood restaurant delivery.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="copySVG(4)">📋 Copy SVG</button>
+              <button class="btn btn-secondary" onclick="downloadSVG(4, 'foodiehub-location-pin.svg')">⬇️ Download</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================== LOGO 5 =================== -->
+        <article class="logo-card">
+          <div class="card-header">
+            <span class="card-number">Concept 05</span>
+            <span class="card-tag">⚡ Modern Tech Monogram</span>
+          </div>
+          <div class="canvas">
+            <div class="logo-unit" id="logo-unit-5">
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="monoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1E3A8A"/>
+                    <stop offset="100%" stop-color="#0F172A"/>
+                  </linearGradient>
+                  <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F59E0B"/>
+                    <stop offset="100%" stop-color="#EA580C"/>
+                  </linearGradient>
+                </defs>
+                <rect x="3" y="3" width="58" height="58" rx="18" fill="#182A20"/>
+                <rect x="3" y="3" width="58" height="58" rx="18" fill="none" stroke="#285D47" stroke-width="2"/>
+                <!-- Monogram 'F' transformed into fork -->
+                <path d="M17 18 H33 M17 18 V46 M17 31 H29" stroke="url(#accentGrad)" stroke-width="4.5" stroke-linecap="round"/>
+                <!-- Prongs of the Fork on Top bar -->
+                <line x1="22" y1="14" x2="22" y2="18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                <line x1="27" y1="14" x2="27" y2="18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                <line x1="32" y1="14" x2="32" y2="18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                <!-- Interlocking 'H' for Hub -->
+                <path d="M37 24 V46 M47 24 V46 M37 35 H47" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                <!-- Golden Hub Dot -->
+                <circle cx="42" cy="18" r="3" fill="#10B981"/>
+              </svg>
+              <div class="logo-typography">
+                <span class="brand-title">Foodie<span class="brand-accent" style="color: #F59E0B;">Hub</span></span>
+                <span class="brand-sub">Tech-Powered Dining</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div>
+              <h3 class="concept-title">The 'FH' Geometric Monogram</h3>
+              <p class="concept-desc">Sleek tech monogram connecting the fork letter 'F' with the restaurant grid 'H'. Premium Silicon-Valley app style branding.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="copySVG(5)">📋 Copy SVG</button>
+              <button class="btn btn-secondary" onclick="downloadSVG(5, 'foodiehub-fh-monogram.svg')">⬇️ Download</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================== LOGO 6 =================== -->
+        <article class="logo-card">
+          <div class="card-header">
+            <span class="card-number">Concept 06</span>
+            <span class="card-tag">🍔 Crave & Delight</span>
+          </div>
+          <div class="canvas">
+            <div class="logo-unit" id="logo-unit-6">
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="burgerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF9800"/>
+                    <stop offset="100%" stop-color="#E65100"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="32" cy="32" r="28" fill="#FFF8E1"/>
+                <circle cx="32" cy="32" r="28" fill="none" stroke="#FFA000" stroke-width="2"/>
+                <!-- Top Burger Bun with Crown notch -->
+                <path d="M18 28 C18 19, 24 16, 32 16 C40 16, 46 19, 46 28 Z" fill="url(#burgerGrad)"/>
+                <!-- Sesame Seeds -->
+                <circle cx="27" cy="22" r="1.2" fill="#FFFFFF"/>
+                <circle cx="32" cy="20" r="1.2" fill="#FFFFFF"/>
+                <circle cx="37" cy="22" r="1.2" fill="#FFFFFF"/>
+                <!-- Melted Cheese Layer (Golden) -->
+                <polygon points="17,30 47,30 43,36 37,32 31,37 25,32 21,35" fill="#FFC107"/>
+                <!-- Fresh Lettuce Wave (Green) -->
+                <path d="M16 34 Q20 37 24 34 Q28 37 32 34 Q36 37 40 34 Q44 37 48 34" stroke="#4CAF50" stroke-width="3" stroke-linecap="round"/>
+                <!-- Patty Layer -->
+                <rect x="18" y="39" width="28" height="4" rx="2" fill="#5D4037"/>
+                <!-- Bottom Bun -->
+                <path d="M19 45 H45 C45 49, 40 51, 32 51 C24 51, 19 49, 19 45 Z" fill="url(#burgerGrad)"/>
+              </svg>
+              <div class="logo-typography">
+                <span class="brand-title">Foodie<span class="brand-accent" style="color: #E65100;">Hub</span></span>
+                <span class="brand-sub">Craving Satisfied</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div>
+              <h3 class="concept-title">The Gourmet Burger & Crown</h3>
+              <p class="concept-desc">Artisan layered burger icon with melted cheese and fresh crisp lettuce. Playful, friendly, and instantly triggers your appetite.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary" onclick="copySVG(6)">📋 Copy SVG</button>
+              <button class="btn btn-secondary" onclick="downloadSVG(6, 'foodiehub-gourmet-burger.svg')">⬇️ Download</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Real-World Mockups Section -->
+      <section class="mockups-section">
+        <div class="section-header">
+          <h2>Brand In Action: Real World Mockups</h2>
+          <p>Dekhiye yeh logo aapke website navbar, mobile app icon, aur delivery packaging par kaisa lagta hai.</p>
+        </div>
+
+        <div class="mockup-grid">
+          
+          <!-- Mockup 1: Website Header Navbar -->
+          <div class="mockup-item">
+            <h3>1. Website Navbar Live Look</h3>
+            <div class="mockup-nav">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg style="width: 32px; height: 32px;" viewBox="0 0 64 64">
+                  <rect x="2" y="2" width="60" height="60" rx="16" fill="#285D47"/>
+                  <path d="M14 42 C14 29 22 29 32 29 C42 29 50 29 50 42 Z" fill="#FFF"/>
+                  <rect x="11" y="42" width="42" height="4" rx="2" fill="#F59E0B"/>
+                  <circle cx="32" cy="24" r="3" fill="#F59E0B"/>
+                </svg>
+                <div style="text-align: left;">
+                  <span style="font-family: var(--font-brand); font-size: 18px; color: #143A2A;">Foodie<span style="color: #FF6B35;">Hub</span></span>
+                </div>
+              </div>
+              <div style="display: flex; gap: 10px; font-size: 12px; font-weight: 600; color: #627267;">
+                <span>Restaurants</span>
+                <span style="color: #FF6B35;">Cart (2)</span>
+              </div>
+            </div>
+            <p style="font-size: 12.5px; color: var(--text-muted);">Crisp 100% vector scaling on any screen.</p>
+          </div>
+
+          <!-- Mockup 2: Mobile App Icon -->
+          <div class="mockup-item">
+            <h3>2. iOS / Android App Icon</h3>
+            <div class="mockup-icon" style="background: linear-gradient(135deg, #285D47, #143A2A);">
+              <svg style="width: 58px; height: 58px;" viewBox="0 0 64 64">
+                <circle cx="32" cy="22" r="3" fill="#F59E0B"/>
+                <path d="M14 42 C14 29 22 29 32 29 C42 29 50 29 50 42 Z" fill="#FFFFFF"/>
+                <rect x="11" y="42" width="42" height="4" rx="2" fill="#F59E0B"/>
+                <path d="M26 18 C24 14 28 12 26 9" stroke="#FF7A59" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M32 17 C30 13 34 11 32 8" stroke="#F59E0B" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M38 18 C36 14 40 12 38 9" stroke="#FF7A59" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p style="font-size: 12.5px; color: var(--text-muted);">Eye-catching on phone home screens.</p>
+          </div>
+
+          <!-- Mockup 3: Delivery Packaging -->
+          <div class="mockup-item">
+            <h3>3. Food Delivery Bag Stamp</h3>
+            <div class="mockup-bag">
+              <div class="bag-stamp">
+                <div style="font-family: var(--font-brand); font-size: 18px; color: #143A2A;">
+                  Foodie<span style="color: #FF6B35;">Hub</span>
+                </div>
+                <div style="font-size: 8px; font-weight: 800; letter-spacing: 1px; color: #627267; text-transform: uppercase;">
+                  Fresh Delivery
+                </div>
+              </div>
+            </div>
+            <p style="font-size: 12.5px; color: var(--text-muted);">Premium print look on craft bags & boxes.</p>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast Notification Element -->
+    <div id="toast" class="toast">
+      <span>✅ SVG code clipboard mein copy ho gaya!</span>
+    </div>
+
+    <script>
+      function setTheme(theme, btn) {
+        document.querySelectorAll('.theme-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = '';
+        if (theme !== 'light') {
+          document.body.classList.add('theme-' + theme);
+        }
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.querySelector('span').innerText = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2600);
+      }
+
+      function getSvgContent(conceptIndex) {
+        const unit = document.getElementById('logo-unit-' + conceptIndex);
+        const svg = unit.querySelector('svg').cloneNode(true);
+        svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+        return svg.outerHTML;
+      }
+
+      function copySVG(conceptIndex) {
+        const svgCode = getSvgContent(conceptIndex);
+        navigator.clipboard.writeText(svgCode).then(() => {
+          showToast(`✅ Concept 0${conceptIndex} ka SVG code copy ho gaya!`);
+        });
+      }
+
+      function downloadSVG(conceptIndex, filename) {
+        const svgCode = getSvgContent(conceptIndex);
+        const blob = new Blob([svgCode], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = filename;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        showToast(`📥 ${filename} download ho raha hai!`);
+      }
+    </script>
+  </body>
+</html>

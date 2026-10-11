@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="accentGrad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="18" fill="#182A20"/>
+  <rect x="3" y="3" width="58" height="58" rx="18" fill="none" stroke="#285D47" stroke-width="2"/>
+  <!-- Fork 'F' -->
+  <path d="M17 18 H33 M17 18 V46 M17 31 H29" stroke="url(#accentGrad5)" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="22" y1="14" x2="22" y2="18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="27" y1="14" x2="27" y2="18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="32" y1="14" x2="32" y2="18" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <!-- Interlocking 'H' -->
+  <path d="M37 24 V46 M47 24 V46 M37 35 H47" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Dot -->
+  <circle cx="42" cy="18" r="3" fill="#10B981"/>
+</svg>

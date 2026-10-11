@@ -1,0 +1,21 @@
+# Node & Dependencies
+node_modules/
+*/node_modules/
+
+# Build artifacts
+dist/
+build/
+.vite/
+*/dist/
+
+# Logs & Environment
+*.log
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/tasks.json
